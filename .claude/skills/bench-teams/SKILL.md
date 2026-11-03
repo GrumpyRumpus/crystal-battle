@@ -12,7 +12,7 @@ Resolve the args: a bare version like `v6` means `monotype/teams/teams_v6.txt`; 
 ## 1. Validate the roster
 
 ```
-node ~/team-tools/validate_teams.js monotype/teams/<file> gen9monotype
+node ~/Developer/team-tools/validate_teams.js monotype/teams/<file> gen9monotype
 ```
 
 Exit 0 = all clean. Exit 1 = at least one team has issues; show the problem lines and stop until fixed. Common trap: extra monotype bans and illegal move combos beyond standard Smogon (Bloodmoon Ursaluna, Annihilape, Bisharp+Knock Off, Blissey+Toxic, Porygon2+Stealth Rock, etc.).
